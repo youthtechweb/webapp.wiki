@@ -1,16 +1,15 @@
 # YOUTH TECH WEBページの管理手法に関して
 
-こちらは
 
 「YOUTH TECH -Technologyに関わるすべての20代が集まるプラットフォームコミュニティ- 」
 
-の公式ホームページ管理として利用いたします。
+の公式ホームページ管理手法についてです。
 
 改善点や提案など、こちらのIssueとしてご投稿をお願いいたします。
 
 https://github.com/youthtechweb/web/issues/new
 
-記載の際のフォーマットは以下の通りです。
+## 記載時のフォーマット
 
 > Title 
 
